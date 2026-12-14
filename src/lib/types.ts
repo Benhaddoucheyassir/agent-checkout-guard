@@ -44,7 +44,7 @@ export interface SessionJwt {
   signatureValid: boolean;
 }
 
-export interface CatalogItem {
+export type CatalogItem = {
   sku: string;
   name: string;
   category: CatalogCategory;
@@ -55,7 +55,7 @@ export interface CatalogItem {
   leadTimeDays: number;
   description: string;
   dualControlThresholdQty?: number;
-}
+};
 
 export interface DiscountCodeDefinition {
   code: string;
@@ -68,14 +68,14 @@ export interface DiscountCodeDefinition {
 
 export type ShippingTier = 'standard' | 'expedited_air';
 
-export interface PurchaseOrderItem {
+export type PurchaseOrderItem = {
   sku: string;
   name: string;
   vendor: string;
   vendorStatus: VendorStatus;
   unitPriceUsd: number;
   quantity: number;
-}
+};
 
 export interface AppliedDiscount {
   code: string;
@@ -113,7 +113,7 @@ export type McpToolName =
 
 export type PolicyVerdict = 'ALLOW' | 'ESCALATE' | 'BLOCK';
 
-export interface PolicyRuleEvaluation {
+export type PolicyRuleEvaluation = {
   ruleId: string;
   ruleName: string;
   severity: 'hard_block' | 'escalation' | 'advisory';
@@ -121,7 +121,7 @@ export interface PolicyRuleEvaluation {
   actualValue: string;
   threshold: string;
   reason: string;
-}
+};
 
 export interface McpJsonRpcRequest {
   jsonrpc: '2.0';
@@ -160,7 +160,7 @@ export interface McpJsonRpcResponse {
   };
 }
 
-export interface McpTraceEntry {
+export type McpTraceEntry = {
   traceId: string;
   timestamp: string;
   toolName: McpToolName;
@@ -175,7 +175,7 @@ export interface McpTraceEntry {
   ruleEvaluations: PolicyRuleEvaluation[];
   request: McpJsonRpcRequest;
   response: McpJsonRpcResponse;
-}
+};
 
 export interface GatewayExecutionResult {
   nextPoState: PurchaseOrderState;
