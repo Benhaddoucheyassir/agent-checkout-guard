@@ -255,6 +255,7 @@ export function ProcurementWorkspace() {
   return (
     <AppShell
       height="fill"
+      variant="surface"
       topNav={
         <TopNav
           heading={
@@ -356,6 +357,7 @@ export function ProcurementWorkspace() {
           onRunPrompt={(prompt) => void runCopilotPrompt(prompt)}
           onRunScenario={handleRunScenario}
           onInspectTrace={handleInspectTrace}
+          onSwitchRole={handleSwitchRole}
           onDismissAlert={() => setLatestAlertTraceId(null)}
         />
       ) : (

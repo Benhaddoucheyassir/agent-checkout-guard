@@ -2,8 +2,12 @@
 
 import type { ReactNode } from 'react';
 import { Theme } from '@astryxdesign/core/theme';
-import { neutralTheme } from '@astryxdesign/theme-neutral/built';
+import { fintechLightTheme } from '@/themes/fintech-light';
 
 export function Providers({ children }: { children: ReactNode }) {
-  return <Theme theme={neutralTheme}>{children}</Theme>;
+  return (
+    <Theme theme={fintechLightTheme} mode="light">
+      {children}
+    </Theme>
+  );
 }
