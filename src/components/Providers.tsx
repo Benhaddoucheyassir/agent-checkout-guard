@@ -5,9 +5,5 @@ import { Theme } from '@astryxdesign/core/theme';
 import { neutralTheme } from '@astryxdesign/theme-neutral/built';
 
 export function Providers({ children }: { children: ReactNode }) {
-  return (
-    <Theme theme={neutralTheme} colorMode="light">
-      {children}
-    </Theme>
-  );
+  return <Theme theme={neutralTheme}>{children}</Theme>;
 }
