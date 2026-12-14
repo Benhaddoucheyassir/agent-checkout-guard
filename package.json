@@ -5,7 +5,7 @@
   "description": "B2B Procurement Storefront & MCP Policy Guardrail application built with Next.js 15, React 19, TypeScript, and Meta Astryx.",
   "scripts": {
     "dev": "next dev --turbopack",
-    "build": "next build --turbopack",
+    "build": "next build",
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
