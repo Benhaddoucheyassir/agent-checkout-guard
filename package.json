@@ -1,0 +1,35 @@
+{
+  "name": "agent-checkout-guard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "B2B Procurement Storefront & MCP Policy Guardrail application built with Next.js 15, React 19, TypeScript, and Meta Astryx.",
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "astryx": "node node_modules/@astryxdesign/cli/clients/cli/bin/astryx.mjs"
+  },
+  "dependencies": {
+    "@astryxdesign/cli": "^0.7.24",
+    "@astryxdesign/core": "^0.7.24",
+    "@astryxdesign/theme-neutral": "^0.7.24",
+    "@stylexjs/stylex": "^0.19.2",
+    "next": "15.5.29",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.29",
+    "typescript": "^5",
+    "vitest": "^3.2.7"
+  }
+}
